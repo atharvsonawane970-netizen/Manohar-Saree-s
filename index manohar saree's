@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f2e9">
+  <meta name="description" content="Discover sarees and occasion wear at Manohar Saree's in Raver, Maharashtra. Order by WhatsApp with free shipping across India.">
+  <title>Manohar Saree's — Tradition, beautifully worn</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">A little tradition, delivered with care <span>·</span> Free shipping across India</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Manohar Saree's home"><span class="brand-mark">M</span><span>Manohar <em>Saree's</em></span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#about">Our story</a><a href="#collection">Collection</a><a href="#reviews">Reviews</a><a href="#contact">Visit us</a>
+    </nav>
+    <a class="button button-dark header-cta" href="https://wa.me/919130403505?text=Hello%20Manohar%20Saree%27s%2C%20I%27d%20love%20to%20see%20your%20collection." target="_blank" rel="noopener">Shop on WhatsApp <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> THE ART OF DRESSING UP</div>
+        <h1>Every occasion<br>deserves a little <i>extra.</i></h1>
+        <p>From everyday elegance to the celebrations you’ll remember forever, find a look that feels like you.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#collection">Explore the collection <span>↗</span></a><a class="text-link" href="#about">Get to know us <span>→</span></a></div>
+        <div class="hero-note"><span class="note-icon">✳</span><span>Thoughtfully chosen styles<br><b>Free shipping across India</b></span></div>
+      </div>
+      <div class="hero-image-wrap">
+        <img class="hero-image" src="assets/saree-5.jpg" alt="Peach embroidered saree from Manohar Saree's collection">
+        <div class="image-caption"><span>THE CELEBRATION EDIT</span><span>01 / 05</span></div>
+        <div class="floating-seal"><span>MADE FOR</span><b>your<br>moments</b><span>WITH LOVE ✳</span></div>
+      </div>
+      <div class="hero-index">RAVER · MAHARASHTRA</div>
+    </section>
+
+    <section class="marquee" aria-label="Our collection"><div>SAREES <span>✳</span> LEHENGAS <span>✳</span> EVERYDAY ETHNIC <span>✳</span> CELEBRATION WEAR <span>✳</span> SAREES <span>✳</span> LEHENGAS <span>✳</span> EVERYDAY ETHNIC <span>✳</span></div></section>
+
+    <section class="intro section-pad" id="about">
+      <div class="section-kicker">A STORE WITH HEART <span>01 — OUR STORY</span></div>
+      <div class="intro-grid"><h2>Style for every<br>chapter of <i>her story.</i></h2><div class="intro-text"><p>Manohar Saree's is a women-owned fashion store in Raver, Maharashtra, established in 2024. We offer a wide range of women’s clothing, from everyday wear to wedding and festive outfits, all under one roof.</p><p>We started with a simple idea: women in Raver and nearby towns should be able to find beautiful, quality ethnic wear without travelling to a big city. Every piece is chosen with care for its fabric, colour, finish and value, so you can shop with confidence for any occasion.</p><a class="text-link" href="#contact">Come say hello <span>→</span></a></div></div>
+      <div class="values"><div><span>✳</span><b>Sarees & bridal wear</b><small>Everyday cotton to wedding finery</small></div><div><span>✳</span><b>Lehengas & occasion looks</b><small>For celebrations, family and guests</small></div><div><span>✳</span><b>Kurtis, dresses & more</b><small>Blouses, co-ords and accessories too</small></div></div>
+      <div class="category-list"><span>EXPLORE OUR RANGE</span><div><p><b>Sarees</b> Georgette & chiffon prints · silk & art silk · cotton & cotton blends · Banarasi & Paithani-style weaves · embroidered, sequin & stone-work designs · lightweight casual styles</p><p><b>Wedding & occasion</b> Bridal sarees · bridal and engagement lehengas · designer lehenga cholis · ready-to-wear and semi-stitched styles · outfits for family and guests</p><p><b>Everyday & accessories</b> Kurtis · kurta sets · western tops · co-ords · dresses · gowns · salwar suits · dress materials · readymade blouses · dupattas · stoles · occasion accessories</p></div></div>
+    </section>
+
+    <section class="collection section-pad" id="collection">
+      <div class="section-kicker">A FEW FAVOURITES <span>02 — THE COLLECTION</span></div>
+      <div class="collection-heading"><div><h2>Wear the <i>feeling.</i></h2><p>Explore a few looks from our collection. Message us to check availability and order.</p></div><a class="text-link" href="https://wa.me/919130403505?text=Hello%20Manohar%20Saree%27s%2C%20please%20share%20your%20latest%20collection." target="_blank" rel="noopener">Ask for more styles <span>↗</span></a></div>
+      <div class="product-grid">
+        <article class="product-card"><a class="product-image" href="assets/saree-1.jpg" target="_blank" aria-label="View mauve saree image"><img src="assets/saree-1.jpg" alt="Mauve and blush geometric saree"><span class="product-tag">EVERYDAY ELEGANCE</span></a><div class="product-info"><div><h3>Mauve Muse Saree</h3><p>Soft tones, easy elegance</p></div><span class="price">₹2,250</span></div><a class="order-link" href="https://wa.me/919130403505?text=Hello%2C%20I%27m%20interested%20in%20the%20Mauve%20Muse%20Saree%20(₹2%2C250).%20Is%20it%20available%3F" target="_blank" rel="noopener">Enquire on WhatsApp <span>↗</span></a></article>
+        <article class="product-card"><a class="product-image" href="assets/saree-2.jpg" target="_blank" aria-label="View red saree image"><img src="assets/saree-2.jpg" alt="Red saree with a traditional geometric pattern"><span class="product-tag">FESTIVE FAVOURITE</span></a><div class="product-info"><div><h3>Crimson Celebration</h3><p>A timeless festive classic</p></div><span class="price">₹1,650</span></div><a class="order-link" href="https://wa.me/919130403505?text=Hello%2C%20I%27m%20interested%20in%20the%20Crimson%20Celebration%20Saree%20(₹1%2C650).%20Is%20it%20available%3F" target="_blank" rel="noopener">Enquire on WhatsApp <span>↗</span></a></article>
+        <article class="product-card"><a class="product-image" href="assets/saree-3.jpg" target="_blank" aria-label="View multicolour saree image"><img src="assets/saree-3.jpg" alt="Multicolour patchwork-inspired saree with green border"><span class="product-tag">A LITTLE BOLD</span></a><div class="product-info"><div><h3>Colour Story Saree</h3><p>Make room for a little joy</p></div><span class="price">₹2,950</span></div><a class="order-link" href="https://wa.me/919130403505?text=Hello%2C%20I%27m%20interested%20in%20the%20Colour%20Story%20Saree%20(₹2%2C950).%20Is%20it%20available%3F" target="_blank" rel="noopener">Enquire on WhatsApp <span>↗</span></a></article>
+        <article class="product-card"><a class="product-image" href="assets/saree-4.jpg" target="_blank" aria-label="View blue saree image"><img src="assets/saree-4.jpg" alt="Blue and red printed saree with ornate border"><span class="product-tag">CELEBRATION WEAR</span></a><div class="product-info"><div><h3>Indigo Festive Saree</h3><p>Colourful, graceful, unforgettable</p></div><span class="price">₹1,650</span></div><a class="order-link" href="https://wa.me/919130403505?text=Hello%2C%20I%27m%20interested%20in%20the%20Indigo%20Festive%20Saree%20(₹1%2C650).%20Is%20it%20available%3F" target="_blank" rel="noopener">Enquire on WhatsApp <span>↗</span></a></article>
+        <article class="product-card"><a class="product-image" href="assets/saree-5.jpg" target="_blank" aria-label="View peach saree image"><img src="assets/saree-5.jpg" alt="Peach embroidered saree with gold detailing"><span class="product-tag">OCCASION READY</span></a><div class="product-info"><div><h3>Peach Glow Saree</h3><p>For your most beautiful moments</p></div><span class="price">₹1,650</span></div><a class="order-link" href="https://wa.me/919130403505?text=Hello%2C%20I%27m%20interested%20in%20the%20Peach%20Glow%20Saree%20(₹1%2C650).%20Is%20it%20available%3F" target="_blank" rel="noopener">Enquire on WhatsApp <span>↗</span></a></article>
+      </div>
+      <p class="shipping-note"><span>✳</span> Free shipping anywhere in India on the styles shown. Please message us to confirm availability before ordering.</p>
+    </section>
+
+    <section class="quote-band"><div class="quote-flower">✳</div><p>“Find something that feels<br>like <i>you.</i>”</p><span>YOUR NEXT FAVOURITE LOOK IS HERE</span><a href="#collection" aria-label="Explore collection">↗</a></section>
+
+    <section class="reviews section-pad" id="reviews">
+      <div class="section-kicker">KIND WORDS <span>03 — REVIEWS</span></div>
+      <div class="reviews-inner"><div><h2>Five stars for<br><i>feeling at home.</i></h2><p>Customers love the variety, quality and friendly service. We’re grateful for every visit, message and kind word.</p><div class="stars" aria-label="5 out of 5 stars">★★★★★ <small>5.0 · 12 Google reviews</small></div><a class="text-link" href="https://www.google.com/maps/search/?api=1&query=Manohar%20Saree%20%26%20Bridal%20Collection%2C%20Raver" target="_blank" rel="noopener">Read all Google reviews <span>↗</span></a></div><div class="review-list"><article class="review-card"><div class="review-by">SONU CHAVAN <span>★★★★★</span></div><p>“Beautiful sari collection with amazing quality. Love the bridal collection. Perfect place for wedding shopping. Excellent costume service and friendly staff.”</p></article><article class="review-card"><div class="review-by">VANDANA ROJESKAR <span>★★★★★</span></div><p>“Saree quality bahut badhiya hai and prices bhi affordable hai must buy.”</p></article><article class="review-card"><div class="review-by">DEEPak SHRIVASTAVA <span>★★★★★</span></div><p>“Very good quality product and in reasonable price.”</p></article><article class="review-card"><div class="review-by">YUTA OKKUTSU <span>★★★★★</span></div><p>“Great variety of collections with affordable prices.”</p></article><article class="review-card"><div class="review-by">POOJA PATIL <span>★★★★★</span></div><p>“Mi Manohar sari madhun sari and dress ghetla… quality khup chan aahe thank you so much Durga tai.”</p></article></div></div>
+      <div class="reel-heading"><h3>Kind words, in their own words</h3><p>Customer stories shared on Instagram</p></div><div class="reel-grid"><a class="reel-card" href="https://www.instagram.com/reel/DgU6b7no2PE/?bqrl=MXV1OWZtNHB4M3pj" target="_blank" rel="noopener"><span>▶</span><b>Customer story</b><small>Watch on Instagram ↗</small></a><a class="reel-card reel-two" href="https://www.instagram.com/reel/DgSx7odIVC-/?dmpr=dTNnZDRhd2htOXhj" target="_blank" rel="noopener"><span>▶</span><b>From our customers</b><small>Watch on Instagram ↗</small></a></div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div class="section-kicker">WE’D LOVE TO SEE YOU <span>04 — GET IN TOUCH</span></div>
+      <div class="contact-grid"><div><h2>Let’s find your<br><i>next favourite.</i></h2><p>Drop by in Raver or message us from anywhere in India. We’ll be happy to help you find the right style.</p><div class="contact-actions"><a class="button button-dark" href="https://wa.me/919130403505?text=Hello%20Manohar%20Saree%27s%2C%20I%27d%20like%20to%20request%20a%20style%20or%20check%20availability." target="_blank" rel="noopener">Request a style <span>↗</span></a><a class="button button-outline" href="https://wa.me/919130403505?text=Hello%20Manohar%20Saree%27s%2C%20I%27d%20like%20to%20plan%20a%20visit%20to%20your%20Raver%20store." target="_blank" rel="noopener">Plan a store visit</a><a class="button button-outline" href="tel:+919130403505">Call 91304 03505</a></div><div class="social-links"><span>FOLLOW ALONG</span><a href="https://www.instagram.com/manohar_saree_collection/" target="_blank" rel="noopener" aria-label="Instagram">Instagram ↗</a><a href="https://wa.me/919130403505" target="_blank" rel="noopener">WhatsApp ↗</a></div></div><div class="contact-details"><div><span>COME BY</span><p>Madhav Krupa Sankul, Bus Depot Market,<br>near People Co-operative Bank,<br>Raver, Maharashtra 425508</p><a class="text-link" href="https://www.google.com/maps/search/?api=1&query=Madhav%20Krupa%20Sankul%2C%20Bus%20Depot%20Market%2C%20Raver%2C%20Maharashtra%20425508" target="_blank" rel="noopener">Get directions <span>↗</span></a></div><div><span>OPEN EVERY DAY</span><p>Monday – Sunday<br>10:00 am – 7:00 pm</p></div><div><span>CALL OR MESSAGE</span><p><a href="tel:+919130403505">+91 91304 03505</a><br><a href="https://wa.me/919130403505" target="_blank" rel="noopener">WhatsApp us ↗</a></p></div></div></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand brand-light" href="#home"><span class="brand-mark">M</span><span>Manohar <em>Saree's</em></span></a><p>Tradition, beautifully worn.</p><span>© <span id="year"></span> Manohar Saree's · Raver, Maharashtra</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <a class="whatsapp-float" href="https://wa.me/919130403505?text=Hello%20Manohar%20Saree%27s%2C%20I%27d%20like%20to%20enquire%20about%20your%20collection." aria-label="Chat on WhatsApp" target="_blank" rel="noopener">◉ <span>Chat with us</span></a>
+  <script src="script.js"></script>
+</body>
+</html>
